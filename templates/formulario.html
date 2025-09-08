@@ -1,0 +1,26 @@
+{% extends 'base.html' %} 
+<!-- Esta línea indica que el archivo hereda la estructura de base.html -->
+
+{% block title %}Formulario{% endblock %}
+<!-- Aquí definimos el título que aparecerá en la pestaña del navegador -->
+
+{% block content %}
+<!-- Contenido principal que se incrusta en el bloque "content" del base.html -->
+
+<h2>Formulario de prueba</h2>
+
+<!-- Formulario que envía datos al backend -->
+<form method="post" action="{{ url_for('formulario') }}">
+    <!-- Campo para el nombre -->
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="nombre" required>
+
+    <!-- Campo para el email -->
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+
+    <!-- Botón para enviar los datos -->
+    <button type="submit">Enviar</button>
+</form>
+
+{% endblock %}

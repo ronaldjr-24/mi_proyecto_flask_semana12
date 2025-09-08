@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+<!-- Heredamos la estructura general desde base.html -->
+
+{% block title %}Resultado{% endblock %}
+<!-- Definimos el título de la pestaña -->
+
+{% block content %}
+<h2>Registro guardado</h2>
+<!-- Encabezado que indica que se guardó un registro -->
+
+<!-- Mostramos los datos del usuario recibido desde Flask -->
+<p>Id: {{ usuario.id }}</p>
+<p>Nombre: {{ usuario.nombre }}</p>
+<p>Email: {{ usuario.email }}</p>
+<p>Fecha: {{ usuario.fecha }}</p>
+
+<!-- Botón/enlace para volver al inicio -->
+<a href="{{ url_for('index') }}">Volver</a>
+{% endblock %}

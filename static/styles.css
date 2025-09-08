@@ -1,0 +1,138 @@
+/* === Reset y tipografía === */
+/* Encabezado y navegación */
+header {
+    background: #d78ee9; /* azul en lugar de verde */
+    color: #dce7d7;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    margin-bottom: 8px;
+    font-size: 1.8em;
+}
+
+nav a {
+    margin-right: 18px;
+    color: #E3F2FD; /* celeste claro */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #BBDEFB;
+    text-decoration: underline dotted;
+}
+
+
+/* === Botones === */
+.btn,
+button {
+    display: inline-block;
+    padding: 12px 18px;
+    background: #3F51B5;
+    color: #dfd8d8;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: all 0.3s ease;
+}
+
+.btn:hover,
+button:hover {
+    background: #303F9F;
+    border-color: #1A237E;
+}
+
+
+/* === Formularios === */
+form {
+    background: #fafafa;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.12);
+    max-width: 420px;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+form input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus {
+    border-color: #3F51B5;
+    box-shadow: 0 0 4px #7986CB;
+    outline: none;
+}
+
+
+/* === Contenido principal === */
+main {
+    padding: 12px;
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #57a4e4;
+}
+
+p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+
+/* === Flashes (mensajes) === */
+.flashes {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 18px;
+}
+
+.flash {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.flash.danger {
+    background: #FFCDD2;
+    color: #B71C1C;
+}
+
+.flash.success {
+    background: #C5E1A5;
+    color: #33691E;
+}
+
+
+/* === Pie de página === */
+footer {
+    margin-top: 35px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #444;
+}
+body {
+    background-color: #e4b2d9; /* Color de fondo claro, puedes cambiarlo */
+    font-family: Arial, sans-serif; /* Mantener tipografía */
+    margin: 0;
+    padding: 0;
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- Título dinámico con bloque de Jinja -->
+    <title>{% block title %}Mi Proyecto Flask{% endblock %}</title>
+    
+    <!-- Vinculación al archivo CSS dentro de /static -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+    <!-- Encabezado de la página -->
+    <header>
+        <h1>Mi Proyecto Flask</h1>
+        <nav>
+            <!-- Menú de navegación con rutas de Flask -->
+            <a href="{{ url_for('index') }}">Inicio</a> |
+            <a href="{{ url_for('formulario') }}">Formulario</a> |
+            <a href="{{ url_for('leer_json') }}">Ver datos JSON </a> |
+            <a href="{{ url_for('leer_csv') }}">Ver datos CSV </a>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección para mostrar mensajes flash (errores o confirmaciones) -->
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        <ul class="flashes">
+            {% for category, message in messages %}
+            <li class="flash {{ category }}">{{ message }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% endwith %}
+
+        <!-- Aquí se insertará el contenido dinámico de cada página -->
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; {{ current_year if current_year else '' }} Diseñado por: Ronald Salazar</p>
+    </footer>
+</body>
+
+</html>
